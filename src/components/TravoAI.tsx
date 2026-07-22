@@ -6,9 +6,8 @@ export default function TravoAI() {
   return (
     <section className="py-24 bg-white dark:bg-zinc-950 text-zinc-900 dark:text-white relative overflow-hidden transition-colors duration-300">
       {/* Background Tech Grid */}
-      <div className="absolute inset-0 z-0 opacity-10 dark:opacity-[0.03]" 
+      <div className="dark:hidden absolute inset-0 z-0 opacity-10" 
            style={{ backgroundImage: 'linear-gradient(rgba(0, 0, 0, 1) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 0, 0, 1) 1px, transparent 1px)', backgroundSize: '40px 40px' }}
-           className="dark:hidden absolute inset-0 z-0 opacity-10"
       >
       </div>
       <div className="absolute inset-0 z-0 opacity-[0.03] hidden dark:block" 
